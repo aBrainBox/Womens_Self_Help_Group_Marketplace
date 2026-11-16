@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <title>Marketplace Products — THIRAL MARKET</title>
+  <meta name="description" content="Explore 25+ handmade crafts, homemade foods, handwoven textiles, herbal beauty products, and farm produce from women-led Self Help Groups.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div class="announcement-bar">CELEBRATING WOMEN-LED BUSINESSES &amp; LOCAL CRAFTSMANSHIP</div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="THIRAL MARKET Home">
+        <span class="brand-mark" aria-hidden="true"><i class="bi bi-shop"></i></span>
+        <span class="brand-logo-text-wrap">
+          <span class="brand-logo-text">THIRAL MARKET</span>
+          <span class="brand-logo-sub">Women's Collective</span>
+        </span>
+      </a>
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="home-2.html" class="nav-link">Home 2</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="products.html" class="nav-link active">Products</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+          <li><a href="dashboard.html" class="nav-link">Dashboard</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <div class="header-utility-group">
+          <button type="button" class="icon-toggle-btn" data-toggle-theme aria-label="Toggle light or dark theme" aria-pressed="false"><i class="bi bi-moon-stars"></i></button>
+          <button type="button" class="icon-toggle-btn" data-toggle-rtl aria-label="Toggle RTL or LTR layout" aria-pressed="false"><i class="bi bi-arrow-left-right"></i></button>
+        </div>
+        <button type="button" class="cart-trigger" data-open-cart aria-label="Open demonstration cart">
+          <i class="bi bi-bag"></i>
+          <span class="cart-count-badge" data-cart-count>0</span>
+        </button>
+        <a href="login.html" class="btn btn-primary btn-sm">Login</a>
+        <button type="button" id="menuToggle" class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <i class="bi bi-list"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobileBackdrop" class="mobile-drawer-backdrop"></div>
+  <aside id="mobileDrawer" class="mobile-drawer" aria-hidden="true" aria-label="Mobile navigation">
+    <div>
+      <div class="mobile-drawer-header">
+        <a href="index.html" class="brand-logo" aria-label="THIRAL MARKET Home">
+          <span class="brand-mark" aria-hidden="true"><i class="bi bi-shop"></i></span>
+          <span class="brand-logo-text-wrap">
+            <span class="brand-logo-text">THIRAL MARKET</span>
+            <span class="brand-logo-sub">Women's Collective</span>
+          </span>
+        </a>
+        <button type="button" id="mobileClose" class="mobile-drawer-close" aria-label="Close menu"><i class="bi bi-x-lg"></i></button>
+      </div>
+      <nav aria-label="Mobile links">
+        <ul class="mobile-nav-list">
+          <li><a href="index.html" class="mobile-nav-link">Home <i class="bi bi-arrow-right"></i></a></li>
+          <li><a href="home-2.html" class="mobile-nav-link">Home 2 <i class="bi bi-arrow-right"></i></a></li>
+          <li><a href="about.html" class="mobile-nav-link">About <i class="bi bi-arrow-right"></i></a></li>
+          <li><a href="products.html" class="mobile-nav-link active">Products <i class="bi bi-arrow-right"></i></a></li>
+          <li><a href="contact.html" class="mobile-nav-link">Contact <i class="bi bi-arrow-right"></i></a></li>
+          <li><a href="dashboard.html" class="mobile-nav-link">Dashboard <i class="bi bi-arrow-right"></i></a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="mobile-drawer-utilities" aria-label="Display and cart controls">
+      <button type="button" class="icon-toggle-btn" data-toggle-theme aria-label="Toggle light or dark theme" aria-pressed="false"><i class="bi bi-moon-stars"></i></button>
+      <button type="button" class="icon-toggle-btn" data-toggle-rtl aria-label="Toggle RTL or LTR layout" aria-pressed="false"><i class="bi bi-arrow-left-right"></i></button>
+      <button type="button" class="cart-trigger" data-open-cart aria-label="Open demonstration cart">
+        <i class="bi bi-bag"></i>
+        <span class="cart-count-badge" data-cart-count>0</span>
+      </button>
+    </div>
+    <div class="mobile-drawer-actions">
+      <a href="login.html" class="btn btn-primary">Login</a>
+    </div>
+  </aside>
+
+  <main>
+    <!-- SECTION 01: PRODUCTS HERO -->
+    <section class="page-hero-banner page-hero-banner--products">
+      <div class="container">
+        <div class="page-hero-inner reveal">
+          <span class="eyebrow">CURATED SHG CATALOGUE (DEMO)</span>
+          <h1>DISCOVER PRODUCTS WITH A STORY.</h1>
+          <p class="lead">Explore handmade crafts, homemade foods, traditional textiles, and thoughtful creations from women-led businesses.</p>
+          
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 02–04: CATEGORY NAVIGATION, FILTER & SEARCH, PRODUCT CATALOGUE -->
+    <section id="catalogSection" class="section">
+      <div class="container">
+        <div class="category-tabs" role="tablist" aria-label="Product categories">
+          <button type="button" class="tab-btn active" data-cat-tab="All">All Products</button>
+          <button type="button" class="tab-btn" data-cat-tab="Handmade Crafts">Handmade Crafts</button>
+          <button type="button" class="tab-btn" data-cat-tab="Homemade Foods">Homemade Foods</button>
+          <button type="button" class="tab-btn" data-cat-tab="Clothing & Textiles">Clothing &amp; Textiles</button>
+          <button type="button" class="tab-btn" data-cat-tab="Beauty & Lifestyle">Beauty &amp; Lifestyle</button>
+          <button type="button" class="tab-btn" data-cat-tab="Agriculture Products">Agriculture Products</button>
+          <button type="button" class="tab-btn" data-cat-tab="Home Essentials">Home Essentials</button>
+        </div>
+
+        <div class="catalog-toolbar" aria-label="Filter and sort products">
+          <div class="filter-field">
+            <label for="filterSearch">Search Products</label>
+            <input type="search" id="filterSearch" class="input-control" placeholder="Search basket, pickle, saree...">
+          </div>
+          <div class="filter-field">
+            <label for="filterCategory">Category</label>
+            <select id="filterCategory" class="input-control">
+              <option value="All">All Categories</option>
+              <option value="Handmade Crafts">Handmade Crafts</option>
+              <option value="Homemade Foods">Homemade Foods</option>
+              <option value="Clothing & Textiles">Clothing &amp; Textiles</option>
+              <option value="Beauty & Lifestyle">Beauty &amp; Lifestyle</option>
+              <option value="Agriculture Products">Agriculture Products</option>
+              <option value="Home Essentials">Home Essentials</option>
+            </select>
+          </div>
+          <div class="filter-field">
+            <label for="filterPrice">Price Range</label>
+            <select id="filterPrice" class="input-control">
+              <option value="all">All Prices (INR)</option>
+              <option value="under-300">Under ₹300</option>
+              <option value="300-600">₹300 – ₹600</option>
+              <option value="above-600">Above ₹600</option>
+            </select>
+          </div>
+          <div class="filter-field">
+            <label for="filterSeller">Seller Collective</label>
+            <select id="filterSeller" class="input-control">
+              <option value="All">All Sellers</option>
+            </select>
+          </div>
+          <div class="filter-field">
+            <label for="filterSort">Sort By</label>
+            <select id="filterSort" class="input-control">
+              <option value="featured">Featured</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="alpha-asc">Name: A to Z</option>
+              <option value="alpha-desc">Name: Z to A</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="catalog-meta-bar">
+          <p id="productCount" style="font-weight:600;color:var(--plum);"></p>
+          <button type="button" id="clearFiltersBtn" class="btn btn-outline btn-sm"><i class="bi bi-arrow-counterclockwise"></i> Clear Filters</button>
+        </div>
+
+        <div id="productGrid" class="product-grid"></div>
+
+        <div id="emptyState" class="empty-state" style="display:none;">
+          <i class="bi bi-search" style="font-size:2rem;color:var(--muted);"></i>
+          <h3 style="margin-top:0.75rem;">No products match your filters</h3>
+          <p style="color:var(--muted);margin-top:0.35rem;">Try clearing your search or selecting a different category.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 07: FINAL CTA -->
+    <section class="cta-banner">
+      <div class="container">
+        <h2>SUPPORT THE MAKERS BEHIND EVERY PRODUCT.</h2>
+        <p>Every item in this demonstration catalog represents the skill and dedication of women-led Self Help Groups.</p>
+        <div class="btn-group">
+          <a href="#catalogSection" class="btn btn-primary">Continue Exploring</a>
+          <a href="register.html" class="btn btn-outline-light">Join as a Seller</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- SECTION 05: PRODUCT DETAILS MODAL -->
+  <div id="productDetailModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="detailTitle">
+    <div class="modal-dialog">
+      <button type="button" id="productDetailClose" class="modal-close" aria-label="Close product details"><i class="bi bi-x-lg"></i></button>
+      <div class="product-modal-grid">
+        <div class="product-modal-img">
+          <img id="detailImg" src="" alt="">
+        </div>
+        <div class="product-modal-body">
+          <span id="detailCat" class="eyebrow" style="margin-bottom:0.25rem;"></span>
+          <h2 id="detailTitle" style="font-size:1.85rem;"></h2>
+          <p style="font-size:0.9rem;color:var(--muted);">
+            <strong id="detailSeller" style="color:var(--plum);"></strong> &middot; <span id="detailLocation"></span>
+          </p>
+          <div id="detailPrice" style="font-size:1.5rem;font-weight:700;color:var(--plum);"></div>
+          <p id="detailDesc" style="color:var(--charcoal);"></p>
+
+          <div style="display:flex;align-items:center;gap:1rem;margin-top:0.5rem;">
+            <div class="qty-control" aria-label="Quantity selector">
+              <button type="button" id="detailQtyMinus" class="qty-btn" aria-label="Decrease quantity">-</button>
+              <span id="detailQtyVal" class="qty-value">1</span>
+              <button type="button" id="detailQtyPlus" class="qty-btn" aria-label="Increase quantity">+</button>
+            </div>
+            <button type="button" id="detailAddToCart" class="btn btn-primary" style="flex:1;"><i class="bi bi-bag-plus"></i> Add to Cart</button>
+          </div>
+          <p style="font-size:0.78rem;color:var(--muted);margin-top:0.35rem;">Frontend demonstration cart only — no real payment or order placement.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SECTION 06: CART DRAWER -->
+  <div id="cartBackdrop" class="mobile-drawer-backdrop"></div>
+  <aside id="cartDrawer" class="cart-drawer" aria-label="Demonstration shopping cart">
+    <div class="cart-drawer-header">
+      <div>
+        <h3 style="font-size:1.3rem;">Demo Cart</h3>
+        <span id="cartItemCount" style="font-size:0.82rem;color:var(--muted);">0 items</span>
+      </div>
+      <button type="button" id="cartCloseBtn" class="mobile-drawer-close" aria-label="Close cart"><i class="bi bi-x-lg"></i></button>
+    </div>
+    <div id="cartItemsWrap" class="cart-drawer-body"></div>
+    <div class="cart-drawer-footer">
+      <div id="cartDemoAlert" class="form-alert info" style="margin-bottom:0.85rem;font-size:0.82rem;">
+        Frontend Demonstration Only: No real payment gateway or live order processing is connected.
+      </div>
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:1rem;">
+        <span style="font-weight:600;">Subtotal (Demo)</span>
+        <strong id="cartSubtotal" style="font-size:1.25rem;color:var(--plum);">₹0</strong>
+      </div>
+      <div style="display:flex;gap:0.6rem;">
+        <button type="button" id="cartClearBtn" class="btn btn-outline btn-sm">Clear</button>
+        <button type="button" id="cartDemoOrderBtn" class="btn btn-primary btn-sm" style="flex:1;">Review Demo Summary</button>
+      </div>
+    </div>
+  </aside>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="footer-brand-lockup">
+            <span class="brand-mark" aria-hidden="true"><i class="bi bi-shop"></i></span>
+            <span class="brand-logo-text-wrap">
+              <span class="footer-brand-title">THIRAL MARKET</span>
+              <span class="brand-logo-sub">Women's Collective</span>
+            </span>
+          </a>
+          <div class="footer-tagline">MADE BY WOMEN. ROOTED IN TRADITION. SHARED WITH THE WORLD.</div>
+          <p class="footer-desc">A curated marketplace connecting customers with authentic crafts, homemade foods, and textiles created by women-led Self Help Groups.</p>
+          <div class="footer-socials">
+            <a href="contact.html" class="social-link" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="contact.html" class="social-link" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="contact.html" class="social-link" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="home-2.html">Home 2</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Seller</h4>
+          <ul class="footer-links">
+            <li><a href="login.html">Seller Login</a></li>
+            <li><a href="register.html">Register as Seller</a></li>
+            <li><a href="dashboard.html">Seller Dashboard</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Categories</h4>
+          <ul class="footer-links">
+            <li><a href="products.html?category=Handmade%20Crafts">Handmade Crafts</a></li>
+            <li><a href="products.html?category=Homemade%20Foods">Homemade Foods</a></li>
+            <li><a href="products.html?category=Clothing%20%26%20Textiles">Textiles</a></li>
+            <li><a href="products.html?category=Beauty%20%26%20Lifestyle">Beauty &amp; Lifestyle</a></li>
+            <li><a href="products.html?category=Agriculture%20Products">Agriculture</a></li>
+            <li><a href="products.html?category=Home%20Essentials">Home Essentials</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 THIRAL MARKET. ALL RIGHTS RESERVED.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/products.js"></script>
+</body>
+</html>
+

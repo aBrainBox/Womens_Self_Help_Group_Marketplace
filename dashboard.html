@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <title>Seller Dashboard — THIRAL MARKET</title>
+  <meta name="description" content="Manage your products, orders, earnings, and seller group profile on THIRAL MARKET.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/dashboard.css">
+</head>
+<body>
+  <div id="dashBackdrop" class="dash-backdrop"></div>
+
+  <div class="dashboard-layout">
+    <aside id="dashSidebar" class="dash-sidebar" aria-label="Seller dashboard navigation">
+      <div>
+        <div class="dash-brand">
+          <a href="index.html" class="brand-logo" aria-label="THIRAL MARKET Home">
+            <span class="brand-mark" style="border-color:var(--gold);" aria-hidden="true"><i class="bi bi-shop"></i></span>
+            <span class="brand-logo-text-wrap">
+              <span class="dash-brand-title">THIRAL MARKET</span>
+              <span class="brand-logo-sub">Women's Collective</span>
+            </span>
+          </a>
+        </div>
+
+        <nav class="dash-nav">
+          <button type="button" class="dash-nav-btn active" data-dash-view="overview"><i class="bi bi-grid-1x2"></i> Overview</button>
+          <button type="button" class="dash-nav-btn" data-dash-view="products"><i class="bi bi-box-seam"></i> My Products</button>
+          <button type="button" class="dash-nav-btn" data-dash-view="add-product"><i class="bi bi-plus-circle"></i> Add Product</button>
+          <button type="button" class="dash-nav-btn" data-dash-view="orders"><i class="bi bi-receipt"></i> Orders</button>
+          <button type="button" class="dash-nav-btn" data-dash-view="earnings"><i class="bi bi-wallet2"></i> Earnings</button>
+          <button type="button" class="dash-nav-btn" data-dash-view="profile"><i class="bi bi-person-badge"></i> My Profile</button>
+          <button type="button" class="dash-nav-btn" data-dash-view="support"><i class="bi bi-question-circle"></i> Help &amp; Support</button>
+        </nav>
+      </div>
+
+      <button type="button" class="dash-nav-btn logout-btn" data-dash-view="logout"><i class="bi bi-box-arrow-right"></i> Logout</button>
+    </aside>
+
+    <div class="dash-main">
+      <header class="dash-topbar">
+        <div class="dash-topbar-left">
+          <button type="button" id="dashMenuToggle" class="dash-menu-toggle" aria-label="Toggle dashboard menu"><i class="bi bi-list"></i></button>
+          <h2 id="dashViewTitle" style="font-size:1.35rem;">Dashboard Overview</h2>
+        </div>
+        <div class="dash-topbar-actions">
+          <div class="header-utility-group">
+            <button type="button" class="icon-toggle-btn" data-toggle-theme aria-label="Toggle light or dark theme" aria-pressed="false"><i class="bi bi-moon-stars"></i></button>
+            <button type="button" class="icon-toggle-btn" data-toggle-rtl aria-label="Toggle RTL or LTR layout" aria-pressed="false"><i class="bi bi-arrow-left-right"></i></button>
+          </div>
+
+          <div class="dash-dropdown-wrap">
+            <button type="button" id="dashNotifBtn" class="icon-toggle-btn dash-notif-btn" aria-label="Notifications" aria-expanded="false" aria-controls="dashNotifMenu">
+              <i class="bi bi-bell"></i>
+              <span id="dashNotifBadge" class="dash-notif-badge">2</span>
+            </button>
+            <div id="dashNotifMenu" class="dash-dropdown dash-notif-menu" hidden>
+              <div class="dash-dropdown-header">
+                <strong>Notifications</strong>
+                <button type="button" id="dashMarkReadBtn" class="dash-mark-read">Mark all read</button>
+              </div>
+              <ul class="dash-notif-list">
+                <li class="dash-notif-item unread">
+                  <span class="dash-notif-icon"><i class="bi bi-bag-check"></i></span>
+                  <div>
+                    <p>New order <strong>#ORD-1042</strong> received for Palm Leaf Basket.</p>
+                    <small>15 mins ago</small>
+                  </div>
+                </li>
+                <li class="dash-notif-item unread">
+                  <span class="dash-notif-icon"><i class="bi bi-box-seam"></i></span>
+                  <div>
+                    <p>Low stock alert: <strong>Handwoven Cotton Saree</strong> (7 left).</p>
+                    <small>2 hours ago</small>
+                  </div>
+                </li>
+                <li class="dash-notif-item">
+                  <span class="dash-notif-icon"><i class="bi bi-wallet2"></i></span>
+                  <div>
+                    <p>Weekly payout of <strong>₹3,420</strong> settled to collective account.</p>
+                    <small>Yesterday</small>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="dash-dropdown-wrap">
+            <button type="button" id="dashProfileBtn" class="dash-profile-trigger" aria-label="Seller profile menu" aria-expanded="false" aria-controls="dashProfileMenu">
+              <img src="assets/images/packaging/women-packaging.jpg" alt="Seller profile avatar" class="dash-profile-avatar">
+              <span id="dashTopbarName" class="dash-profile-name">Meenakshi</span>
+              <i class="bi bi-chevron-down dash-profile-caret" aria-hidden="true"></i>
+            </button>
+            <div id="dashProfileMenu" class="dash-dropdown dash-profile-menu" hidden>
+              <div class="dash-profile-menu-head">
+                <strong id="dashMenuUserName">Meenakshi Sundaram</strong>
+                <span id="dashMenuUserGroup">Kaveri Women Collective</span>
+              </div>
+              <button type="button" class="dash-dropdown-item" data-profile-action="profile"><i class="bi bi-person-badge"></i> My Profile</button>
+              <a href="index.html" class="dash-dropdown-item"><i class="bi bi-shop"></i> View Storefront</a>
+              <button type="button" class="dash-dropdown-item danger" data-profile-action="logout"><i class="bi bi-box-arrow-right"></i> Logout</button>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main id="dashContent" class="dash-content"></main>
+    </div>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/dashboard.js"></script>
+</body>
+</html>
+

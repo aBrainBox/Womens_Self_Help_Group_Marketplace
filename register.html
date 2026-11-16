@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <title>Seller Registration — THIRAL MARKET</title>
+  <meta name="description" content="Create your THIRAL MARKET seller account for women-led Self Help Groups and artisan enterprises.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="auth-portal-body">
+  <div class="floating-utility-bar">
+    <button type="button" class="icon-toggle-btn" data-toggle-theme aria-label="Toggle light or dark theme" aria-pressed="false">
+      <i class="bi bi-moon-stars"></i>
+    </button>
+    <button type="button" class="icon-toggle-btn" data-toggle-rtl aria-label="Toggle RTL or LTR layout" aria-pressed="false">
+      <i class="bi bi-arrow-left-right"></i>
+    </button>
+  </div>
+
+  <main class="auth-portal-main">
+    <section class="auth-portal-card" aria-labelledby="registerHeading">
+      <a href="index.html" class="brand-logo auth-portal-brand" aria-label="THIRAL MARKET Home">
+        <span class="brand-mark" aria-hidden="true"><i class="bi bi-shop"></i></span>
+        <span class="brand-logo-text-wrap">
+          <span class="brand-logo-text">THIRAL MARKET</span>
+          <span class="brand-logo-sub">Women's Collective</span>
+        </span>
+      </a>
+
+      <div class="auth-portal-header">
+        <h1 id="registerHeading">Create Seller Account</h1>
+        <p>Set up your THIRAL MARKET seller portal.</p>
+      </div>
+
+      <div id="regSocialAlert" class="form-alert" role="status"></div>
+
+      <form id="registerForm" novalidate>
+        <div class="form-group">
+          <label class="form-label" for="regGroupName">Self Help Group / Business Name *</label>
+          <input type="text" id="regGroupName" class="input-control" placeholder="Mullai Women Collective" required>
+          <span class="field-error" id="errRegGroupName"></span>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="regContactPerson">Contact Person Name *</label>
+          <input type="text" id="regContactPerson" class="input-control" placeholder="Meenakshi Sundaram" required>
+          <span class="field-error" id="errRegContactPerson"></span>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="regDistrict">District / Town *</label>
+          <input type="text" id="regDistrict" class="input-control" placeholder="Madurai, Tamil Nadu" required>
+          <span class="field-error" id="errRegDistrict"></span>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="regCategory">Main Product Category *</label>
+          <select id="regCategory" class="input-control" required>
+            <option value="">Select main category</option>
+            <option value="Handmade Crafts">Handmade Crafts</option>
+            <option value="Homemade Foods">Homemade Foods</option>
+            <option value="Clothing & Textiles">Clothing &amp; Textiles</option>
+            <option value="Beauty & Lifestyle">Beauty &amp; Lifestyle</option>
+            <option value="Agriculture Products">Agriculture Products</option>
+            <option value="Home Essentials">Home Essentials</option>
+          </select>
+          <span class="field-error" id="errRegCategory"></span>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="regEmail">Email Address *</label>
+          <input type="email" id="regEmail" class="input-control" placeholder="seller@example.com" required>
+          <span class="field-error" id="errRegEmail"></span>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="regPhone">Phone Number *</label>
+          <input type="tel" id="regPhone" class="input-control" placeholder="+91 98765 43210" required>
+          <span class="field-error" id="errRegPhone"></span>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="regPassword">Password *</label>
+          <div class="password-wrap">
+            <input type="password" id="regPassword" class="input-control" placeholder="Minimum 6 characters" style="padding-inline-end:2.75rem;" required>
+            <button type="button" class="password-toggle" data-toggle-password="regPassword" aria-label="Show password">
+              <i class="bi bi-eye"></i>
+            </button>
+          </div>
+          <span class="field-error" id="errRegPassword"></span>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="regConfirmPassword">Confirm Password *</label>
+          <div class="password-wrap">
+            <input type="password" id="regConfirmPassword" class="input-control" placeholder="Re-enter password" style="padding-inline-end:2.75rem;" required>
+            <button type="button" class="password-toggle" data-toggle-password="regConfirmPassword" aria-label="Show password">
+              <i class="bi bi-eye"></i>
+            </button>
+          </div>
+          <span class="field-error" id="errRegConfirmPassword"></span>
+        </div>
+
+        <div class="form-group">
+          <label style="display:flex;align-items:flex-start;gap:0.6rem;cursor:pointer;font-size:0.88rem;">
+            <input type="checkbox" id="regTerms" style="margin-top:0.25rem;" required>
+            <span>I agree to the Seller Guidelines and Terms of Service.</span>
+          </label>
+          <span class="field-error" id="errRegTerms"></span>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width:100%;letter-spacing:0.06em;">CREATE SELLER ACCOUNT</button>
+      </form>
+
+      <div id="regSuccessBox" style="display:none;text-align:center;padding:1.5rem 0.5rem;">
+        <i class="bi bi-check-circle-fill" style="font-size:2.75rem;color:#1F5125;"></i>
+        <h2 style="margin-top:0.75rem;margin-bottom:0.45rem;">Account Registered (Demo)</h2>
+        <p style="color:var(--muted);margin-bottom:1.25rem;">
+          Your seller details for <strong id="regSavedEmail"></strong> have been saved locally.
+        </p>
+        <a href="login.html" class="btn btn-primary" style="width:100%;">PROCEED TO SIGN IN</a>
+      </div>
+
+      <div class="auth-divider">OR</div>
+
+      <div class="auth-social-row">
+        <button type="button" class="auth-social-btn" data-demo-social="Google">
+          <i class="bi bi-google"></i> Google
+        </button>
+        <button type="button" class="auth-social-btn" data-demo-social="Apple">
+          <i class="bi bi-apple"></i> Apple
+        </button>
+      </div>
+
+      <div class="auth-portal-footer">
+        Already have an account? <a href="login.html">Sign In</a>
+      </div>
+    </section>
+  </main>
+
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/auth.js"></script>
+</body>
+</html>
